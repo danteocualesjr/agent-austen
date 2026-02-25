@@ -1,0 +1,29 @@
+{
+  "name": "agent-austen",
+  "version": "1.0.0",
+  "description": "Agent Austen - Node.js application",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "test": "node --test src/**/*.test.js",
+    "lint": "eslint src/",
+    "lint:fix": "eslint src/ --fix"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/danteocualesjr/agent-austen.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/danteocualesjr/agent-austen/issues"
+  },
+  "homepage": "https://github.com/danteocualesjr/agent-austen#readme",
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.0.2"
+  }
+}
